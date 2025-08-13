@@ -23,6 +23,10 @@ app.post("/",(req,res)=>{
     app.send("post Path");
 });
 
+app.get("/:username/:id",(req, res) => {
+    console.log(req.params);
+    res.send("Hello, I am root");
+});
 // app.use((req,res) => {
 //     //console.log(req);
 //     console.log("Request is received");

@@ -1,0 +1,23 @@
+<%- include("include/head.ejs"); %>
+
+<body>
+  <h1>This page is for @<%= data.name %></h1>
+
+  <button>Follower</button>&nbsp;&nbsp;&nbsp;
+  <button>Massege</button>
+
+  <p>
+    Followers: <%= data.followers %> &nbsp;&nbsp;&nbsp;&nbsp; Following: <%= data.following %>
+  </p>
+  <hr />
+
+  <% for(let post of data.posts) { %>
+    <img src="<%= post.image %>" alt="Some image"> 
+  <p>
+    Like: <%= post.likes %> &nbsp;&nbsp;&nbsp;&nbsp; Comments: <%= post.comments %>
+  </p>
+  <% } %>
+ <%- include("include/footer.ejs") %> 
+  <script src="/app.js"></script>
+</body>
+</html>

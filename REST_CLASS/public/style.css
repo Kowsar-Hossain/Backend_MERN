@@ -1,0 +1,13 @@
+h1{
+    color: mediumvioletred;
+}
+
+.post{
+    background-color: gray;
+    height: 100px;
+    width: 100 px;
+}
+
+.user{
+    font-style: italic;
+}
